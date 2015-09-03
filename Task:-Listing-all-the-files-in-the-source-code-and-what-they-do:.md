@@ -56,9 +56,9 @@ Game Controller	The Game Controller is responsible for controlling the game, man
 **Attack Result**	AttackResult gives the result after a shot has been made i.e. The result of the attack, The ship, if any, involved in this result etc.
 BattleShips Game	The BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players’ ships are all deployed before starting the game. It also allows players to shoot and swap turns between players. It will also check if players are destroyed.
 **Direction ** The direction the ship can be oriented. i.e. right/left/down/up
-**SeaGrid **	The SeaGrid is the grid upon which the ships are deployed:
+**SeaGrid 	The SeaGrid is the grid upon which the ships are deployed:
 •The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
-**Sea Grid Adapter**	The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+Sea Grid Adapter	The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
 Ship	A Ship has all the details about itself. For example the ship name, size, number of hits taken and the location. It’s able to add tiles, remove, and hits taken and if it’s deployed and destroyed. Deployment information is supplied to allow ships to be drawn.
 **Ship Name**	The names of all of the ships in the game.
 **Tile**	Tile knows its location on the grid, if it is a ship and if it has been shot before.
