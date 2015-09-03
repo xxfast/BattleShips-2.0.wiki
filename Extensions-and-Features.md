@@ -10,4 +10,5 @@ Optional -
 
  1. Chat feature while playing with an opponent
  2. Time limit for each hit in seconds - Adds excitement to the game. 
- 3. 
+ 3. Highlighting of the cells as the opponent hovers over the cell before placing a hit.
+  
